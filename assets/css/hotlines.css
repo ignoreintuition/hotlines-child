@@ -1,0 +1,148 @@
+.wp-block-post-title {
+     margin: 0 0 12px 0 !important;
+     font-size: clamp(2rem, 3vw, 3rem) !important;
+     line-height: 1.1 !important;
+     font-weight: 700 !important;
+     font-size: clamp(1.5rem, 2.2vw, 2.5rem);
+     line-height: 1.05;
+     font-weight: 800;
+     text-decoration: none;
+}
+ .wp-block-post-title a {
+     text-decoration: none !important;
+     color: #000000;
+     text-decoration: none;
+}
+
+.hotlines-cta .wp-block-button__link {
+  background: #2B2B2B !important;
+  color: #ffffff !important;
+  padding: 14px 28px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.hotlines-cta .wp-block-button__link:hover {
+  background: #D96A1D !important;
+  transform: translateY(-2px);
+}
+
+.wp-blocavorites li img,
+.hotlines-favorites li video,
+.hotlines-favorites li iframe {
+  width: 260px;
+  max-width: 260px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+/* Title */
+.hotlines-favorites li a {
+  color: #111827 !important;
+  font-weight: 700;
+  font-size: 24px;
+  text-decoration: none;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .hotlines-favorites li {
+    display: block;
+  }
+
+  .hotlines-favorites li img,
+  .hotlines-favorites li video,
+  .hotlines-favorites li iframe {
+    width: 100%;
+    max-width: 100%;
+    margin-bottom: 16px;
+  }
+}
+.ast-primary-header-bar {
+    background-color: #F8F4EC;
+}
+
+.ast-builder-menu-1 .menu-link {
+    color: #3B2A1E;
+}
+ a {
+  color: #d96a1d !important;
+}
+
+/* Menu spacing */
+.wp-block-navigation__container {
+  gap: 28px;
+}
+
+.woocommerce ul.products li.product .button,
+.single-product .single_add_to_cart_button {
+    background: #2B2B2B !important;
+    color: #ffffff !important;
+    border-radius: 6px;
+    font-weight: 700;
+    padding: 14px 24px;
+}
+
+.woocommerce ul.products li.product .button:hover,
+.single-product .single_add_to_cart_button:hover {
+    background: #444444 !important;
+}
+
+/* Favorites page */
+.hotlines-favorites ul {
+  padding-left: 0;
+}
+
+/* Each favorite item */
+.hotlines-favorites li {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding: 24px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Keep video/image fixed size */
+.hotlines-fk-image img,
+.wp-block-post-featured-image img {
+  filter: none !important;
+  opacity: 1 !important;
+}
+
+.wp-block-cover__background,
+.wp-block-cover__gradient-background {
+  opacity: 0 !important;
+}
+
+/* Main header/menu */
+.site-header,
+.wp-block-template-part header {
+  background: #f7f1e8;
+  border-bottom: 1px solid rgba(0,0,0,0.08);
+}
+
+/* Navigation links */
+.wp-block-navigation a,
+.main-navigation a {
+  color: #1f1f1f !important;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+/* Hover state */
+.wp-block-navigation a:hover,
+.main-navigation a:hover {
+  color: #d96a1d !important;
+}
+
+/* Current page */
+.wp-block-navigation .current-menu-item > a,
+.main-navigation .current-menu-item >
