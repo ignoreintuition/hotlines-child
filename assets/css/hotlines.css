@@ -15,12 +15,14 @@
 }
 
 .hotlines-cta .wp-block-button__link {
-  background: #2B2B2B !important;
+.hotlines-cta .wp-block-button__link {
+  background: #FF6700 !important;
   color: #ffffff !important;
-  padding: 14px 28px;
+  padding: 16px 32px;
   border-radius: 6px;
-  font-weight: 600;
-  text-decoration: none;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
   transition: all 0.3s ease;
 }
 
@@ -146,3 +148,32 @@
 /* Current page */
 .wp-block-navigation .current-menu-item > a,
 .main-navigation .current-menu-item >
+
+.hotlines-heat-nav {
+  gap: 0 !important;
+  column-gap: 0 !important;
+}
+
+.hotlines-heat-nav figure,
+.hotlines-heat-nav .wp-block-image,
+.hotlines-heat-nav .wp-block-column {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.hotlines-heat-nav img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Pull the images together to compensate for transparent padding */
+.hotlines-heat-nav figure:nth-child(2),
+.hotlines-heat-nav .wp-block-column:nth-child(2) {
+  margin-left: -35px !important;
+}
+
+.hotlines-heat-nav figure:nth-child(3),
+.hotlines-heat-nav .wp-block-column:nth-child(3) {
+  margin-left: -35px !important;
+}
