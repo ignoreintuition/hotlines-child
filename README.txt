@@ -33,6 +33,11 @@ set it under Appearance > Customize > Site Identity (or the corresponding Astra
 header builder Site Logo control).
 
 WHAT CHANGED
+- My Account's Downloads item is now My Templates, linking to the published
+  /templates/ page (or /library/ if that is the existing page). Old account
+  downloads URLs redirect there too. Ensure one of these pages is published
+  and contains [pyropaths_library]. Page titles and main menus are edited in
+  WordPress separately. Links use the configured site domain.
 - New PyroPaths palette applied to Astra header/navigation, body, links, forms,
   buttons, footer, and WooCommerce.
 - Gutenberg editor palette now includes the six PyroPaths colors.

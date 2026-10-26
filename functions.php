@@ -70,3 +70,44 @@ function hotlines_editor_brand_support() {
     );
 }
 add_action( 'after_setup_theme', 'hotlines_editor_brand_support', 20 );
+
+/**
+ * Use the existing templates page instead of WooCommerce's separate downloads.
+ * Resolve its permalink so links follow the site's configured domain.
+ */
+function hotlines_templates_url() {
+    foreach ( array( 'templates', 'library' ) as $path ) {
+        $page = get_page_by_path( $path );
+        if ( $page && 'publish' === $page->post_status ) {
+            return get_permalink( $page );
+        }
+    }
+
+    return home_url( '/templates/' );
+}
+
+function hotlines_account_templates_menu( $items ) {
+    if ( isset( $items['downloads'] ) ) {
+        $items['downloads'] = __( 'My Templates', 'hotlines' );
+    }
+    return $items;
+}
+add_filter( 'woocommerce_account_menu_items', 'hotlines_account_templates_menu', 20 );
+
+function hotlines_account_templates_endpoint_url( $url, $endpoint, $value, $permalink ) {
+    if ( 'downloads' === $endpoint ) {
+        return hotlines_templates_url();
+    }
+    return $url;
+}
+add_filter( 'woocommerce_get_endpoint_url', 'hotlines_account_templates_endpoint_url', 20, 4 );
+
+/** Redirect bookmarks to the old account downloads screen as well. */
+function hotlines_redirect_account_downloads() {
+    if ( function_exists( 'is_account_page' ) && is_account_page()
+        && function_exists( 'is_wc_endpoint_url' ) && is_wc_endpoint_url( 'downloads' ) ) {
+        wp_safe_redirect( hotlines_templates_url() );
+        exit;
+    }
+}
+add_action( 'template_redirect', 'hotlines_redirect_account_downloads' );
